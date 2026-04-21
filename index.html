@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelly - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <img src="assets/logotype.png" alt="Intelly">
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="active">
+                    <a href="#">
+                        <i class="fas fa-th-large"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Order</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Report</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Track</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-wrench"></i>
+                        <span>Maintenance</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-user"></i>
+                        <span>User</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-user-shield"></i>
+                        <span>Role</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="main-wrapper">
+
+        <header class="topbar">
+            <div class="topbar-search">
+                <i class="fas fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="topbar-actions">
+                <div class="topbar-user">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <span class="user-name">Dirressa Surger</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <button class="icon-btn">
+                    <i class="fas fa-ellipsis-vertical"></i>
+                </button>
+            </div>
+        </header>
+
+        <main class="content">
+            <h1 class="page-title">Dashboard</h1>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #7C3AED, #9F67FF);">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">2.409 <span class="badge-up">+1%</span></div>
+                        <div class="stat-label">Jumlah Pemesanan</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #059669, #34D399);">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">68,9%</div>
+                        <div class="stat-label">Pemesanan Terkait</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #2563EB, #60A5FA);">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">68,9%</div>
+                        <div class="stat-label">KPI Driver</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #DB2777, #F472B6);">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">3.509</div>
+                        <div class="stat-label">Total Customer</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="charts-row">
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Statistik Pemesanan</h2>
+                        <div class="date-pill">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>10/10/2021</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="bar-chart">
+                        <div class="y-labels">
+                            <span>800</span>
+                            <span>700</span>
+                            <span>600</span>
+                            <span>500</span>
+                            <span>400</span>
+                            <span>300</span>
+                            <span>200</span>
+                            <span>100</span>
+                            <span>0</span>
+                        </div>
+                        <div class="bars-wrapper">
+                            <div class="bars-track">
+                                <div class="bar-item" style="height: 56%"></div>
+                                <div class="bar-item" style="height: 40%"></div>
+                                <div class="bar-item" style="height: 85%"></div>
+                                <div class="bar-item" style="height: 62%"></div>
+                                <div class="bar-item" style="height: 47%"></div>
+                                <div class="bar-item" style="height: 35%"></div>
+                                <div class="bar-item" style="height: 90%"></div>
+                                <div class="bar-item" style="height: 58%"></div>
+                                <div class="bar-item" style="height: 70%"></div>
+                                <div class="bar-item" style="height: 43%"></div>
+                                <div class="bar-item" style="height: 78%"></div>
+                                <div class="bar-item" style="height: 52%"></div>
+                                <div class="bar-item" style="height: 63%"></div>
+                                <div class="bar-item" style="height: 44%"></div>
+                                <div class="bar-item" style="height: 93%"></div>
+                                <div class="bar-item" style="height: 65%"></div>
+                                <div class="bar-item" style="height: 50%"></div>
+                                <div class="bar-item" style="height: 36%"></div>
+                                <div class="bar-item" style="height: 82%"></div>
+                                <div class="bar-item" style="height: 55%"></div>
+                                <div class="bar-item" style="height: 72%"></div>
+                                <div class="bar-item" style="height: 48%"></div>
+                                <div class="bar-item" style="height: 88%"></div>
+                                <div class="bar-item" style="height: 66%"></div>
+                            </div>
+                            <div class="x-labels">
+                                <span>1</span><span>2</span><span>3</span><span>4</span>
+                                <span>5</span><span>6</span><span>7</span><span>8</span>
+                                <span>9</span><span>10</span><span>11</span><span>12</span>
+                                <span>13</span><span>14</span><span>15</span><span>16</span>
+                                <span>17</span><span>18</span><span>19</span><span>20</span>
+                                <span>21</span><span>22</span><span>23</span><span>24</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 class="card-title" style="margin-bottom: 16px;">Customer Pemesanan Terbanyak</h2>
+                    <table class="simple-table">
+                        <tbody>
+                            <tr><td>PT Jayan Cipta Sebar</td><td>419</td></tr>
+                            <tr><td>CV ABCD</td><td>446</td></tr>
+                            <tr><td>CV Gajah Terbisa Jokowi</td><td>423</td></tr>
+                            <tr><td>PT Jowo Sehati</td><td>412</td></tr>
+                            <tr><td>PT Inser Cipta Sehati</td><td>413</td></tr>
+                            <tr><td>PT Mitra Nusantara</td><td>312</td></tr>
+                            <tr><td>PT Semockrona Indonesia</td><td>308</td></tr>
+                            <tr><td>Pahle Java</td><td>298</td></tr>
+                            <tr><td>PVN Arif Andak</td><td>297</td></tr>
+                            <tr><td>Persatuan Corporate University</td><td>276</td></tr>
+                            <tr><td>Pertaming VCI T</td><td>261</td></tr>
+                            <tr><td>PT Pertamong Marg Sejahkjore</td><td>255</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Overview Pemesanan</h2>
+                    <div class="search-inline">
+                        <i class="fas fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search...">
+                    </div>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Customer</th>
+                            <th>Jenis</th>
+                            <th>Kuantitas</th>
+                            <th>Tanggal Pengiriman</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Brad Simmons</td>
+                            <td>Perorangan</td>
+                            <td>7050 Liter</td>
+                            <td>31 Desember 2021</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Jessie Charlson</td>
+                            <td>Tulsa</td>
+                            <td>3080 Liter</td>
+                            <td>30 November 2021</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Brad Simmons</td>
+                            <td>Perorangan</td>
+                            <td>7050 Liter</td>
+                            <td>31 Desember 2021</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Jessie Charlson</td>
+                            <td>Tulsa</td>
+                            <td>3080 Liter</td>
+                            <td>30 November 2021</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Brad Simmons</td>
+                            <td>Perorangan</td>
+                            <td>7050 Liter</td>
+                            <td>31 Desember 2021</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Jessie Charlson</td>
+                            <td>Tulsa</td>
+                            <td>3080 Liter</td>
+                            <td>30 November 2021</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Brad Simmons</td>
+                            <td>Perorangan</td>
+                            <td>7050 Liter</td>
+                            <td>31 Desember 2021</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="pagination">
+                    <button class="page-btn">Prev</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <span class="page-dots">...</span>
+                    <button class="page-btn">Next</button>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>
